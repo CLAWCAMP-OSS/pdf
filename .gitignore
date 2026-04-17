@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Output
+*.pdf
+!examples/*.pdf
+*.html
+/tmp/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
